@@ -1,1 +1,1 @@
-Welcome to the Boltzmann wiki!
+Multiscale modeling of metabolism, cell regulation and multicellular simulations. The Boltzmann project is focused on developing new models, methods and theories for applying rigorous mass action dynamics to biological systems. The key concept is that rescaling of the usual ordinary differential equation for mass action kinetics results in an equation that can be solved if one knows the chemical potentials.   
